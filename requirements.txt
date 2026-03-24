@@ -1,0 +1,2 @@
+anthropic>=0.25.0
+openai>=1.0.0      # used for Ollama's OpenAI-compatible API
